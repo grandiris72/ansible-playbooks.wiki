@@ -15,7 +15,7 @@ To configure server for aws ec2 creation:
 4. Install the following ansible collections: 
    - `ansible-galaxy collection install community.aws`
    - `ansible-galaxy collection install amazon.aws`
-   - `ansible-galaxy collection install newrelic.newrelic-infra`
+   - `ansible-galaxy install newrelic.newrelic-infra`
 
 5. Add pem key to .ssh directory
    - `cd ~/.ssh/`
