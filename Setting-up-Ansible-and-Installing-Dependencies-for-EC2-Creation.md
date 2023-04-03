@@ -41,6 +41,7 @@ To configure server for aws ec2 creation:
 11. Define ansible inventory file
    - `cd /path/of/desired/inventory/file`
    - `wget https://raw.githubusercontent.com/grandiris72/ansible-playbooks/main/aws_ec2.yaml`
+   - `wget https://raw.githubusercontent.com/grandiris72/ansible-playbooks/main/createawsec2instance.yml`
  
 
 12. Point the ansible.cfg to inventory file
