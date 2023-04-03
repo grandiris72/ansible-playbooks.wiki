@@ -19,7 +19,7 @@ To configure server for aws ec2 creation:
 
 6. Install ansible:
 
-`sudo apt-get install ansible`
+`sudo apt-get install ansible -y`
 
 7. Install the following ansible collections: 
    - `ansible-galaxy collection install community.aws`
